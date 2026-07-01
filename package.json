@@ -1,0 +1,14 @@
+{
+  "name": "sphere-tip-bot",
+  "version": "1.0.0",
+  "description": "Simple tip/settlement agent built on the Sphere pattern for Unicity testnet2 (Bronze submission)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "body-parser": "^1.20.2"
+  }
+}
+
